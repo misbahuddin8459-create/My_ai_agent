@@ -1,0 +1,32 @@
+﻿# AI Models (Too large for GitHub)
+*.nemo
+*.onnx
+*.onnx.json
+*.bin
+*.pt
+
+# Temporary Audio Files
+*.wav
+*.mp3
+*.ogg
+
+# Secrets & Environment Variables
+.env
+credentials.json
+token.json
+
+# Node.js & WhatsApp Sessions
+node_modules/
+.wwebjs_auth/
+.wwebjs_cache/
+auth_info_baileys/
+
+# Python Cache & Virtual Envs
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Windows Binaries & CUDA Libraries
+*.dll
+*.exe

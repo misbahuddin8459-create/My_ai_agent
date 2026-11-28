@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+requests
+SpeechRecognition
+PyAudio
+duckduckgo-search
+discord.py
+flask
+piper-tts
+sounddevice
+python-dotenv
+numpy<2.0.0
